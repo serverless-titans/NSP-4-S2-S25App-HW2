@@ -369,7 +369,7 @@ func main() {
 	http.HandleFunc("/health", healthHandler)
 	http.HandleFunc("/", generateHandler) // Changed default route to generateHandler
 
-	log.Printf("Starting server on port %s...", port)
+	log.Printf("Starting HTTP server on port %s...", port)
 	if err := http.ListenAndServe(":"+port, nil); err != nil {
 		log.Fatalf("Server failed: %v", err)
 	}
